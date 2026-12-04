@@ -1,6 +1,6 @@
 # Fish-the-Phish: AI-Powered Email Forensics
 
-**Fish-the-Phish** is a sophisticated security tool that deconstructs suspicious emails using a multi-layered forensic approach. It combines real-time URL reputation checks, domain age verification, and Large Language Model (LLM) analysis to determine if an email is a phishing attempt.
+**Fish-the-Phish** is a security tool that dectects suspicious emails using a multi-layered forensic approach. It combines real-time URL reputation checks, domain age verification, and Large Language Model (LLM) analysis to determine if an email is a phishing attempt.
 
 ---
 
@@ -13,7 +13,7 @@
 
 
 * **AI Intelligence Layer:** Uses **Groq (Llama 3.3 70B)** to analyze the psychological triggers (urgency, fear, greed) and technical discrepancies in the content.
-* **⚡ High Performance:** Implements parallel API calling and Groq’s ultra-fast LPU inference.
+* **High Performance:** Implements parallel API calling and Groq’s ultra-fast LPU inference.
 
 ---
 
